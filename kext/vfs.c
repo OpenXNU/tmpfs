@@ -1378,6 +1378,7 @@ fs_mount(mount_t mp, __unused vnode_t device, user_addr_t data, vfs_context_t co
 	strlcpy(stat->f_mntfromname, "tmpfs", sizeof(stat->f_mntfromname));
 	vfs_setfsprivate(mp, volume);
 	vfs_setflags(mp, MNT_LOCAL);
+	vfs_setlocklocal(mp);
 	return 0;
 }
 
