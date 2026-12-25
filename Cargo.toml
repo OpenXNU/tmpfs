@@ -1,0 +1,15 @@
+[package]
+name = "tmpfs"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[profile.test]
+opt-level = 2
+
+[dependencies]
+unicode-normalization = { version = "0.1.26", default-features = false }
